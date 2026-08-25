@@ -1,1 +1,1 @@
-
+Archivo utilizado para realizar las pruebas de auditoría de acceso a objetos en Windows Server.
